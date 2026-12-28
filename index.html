@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Library Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>My Digital Library Management System</h1>
+        <p>Manage your books</p>
+    </header>
+    <form id="bookForm">
+
+        <input type="text" id="bookTitle" placeholder="Book Title" required>
+
+        <input type="text" id="bookAuthor" placeholder="Author Name" required>
+
+        <input type="text" id="bookCategory" placeholder="Book Category" required>
+
+        <input type="number" id="bookYear" placeholder="Publication Year" required>
+
+        <input type="url" id="bookImage" placeholder="Book Cover Image URL (Optional)">
+
+        <select id="bookStatus" required>
+
+            <option value="">Select Status</option>
+
+            <option value="Available">Available</option>
+
+            <option value="Borrowed">Borrowed</option>
+
+        </select>
+
+        <button type="submit">Add Book</button>
+
+    </form>
+
+    <h2>My Book Collection</h2>
+    <input id="searchInput" type="text" placeholder="search by book title or author" >
+    <select name="Status" id="filterInput">
+        <option value="all">All Books</option>
+        <option value="fiction">fiction</option>
+        <option value="Technology">Technology</option>
+        <option value="Available">Available</option>
+        <option value="Borrowed">Borrowed</option>
+    </select>
+
+    <div id="bookContainer">
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
