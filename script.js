@@ -124,6 +124,7 @@ function displayBooks(bookList = books) {
         bookCard.appendChild(year);
         bookCard.appendChild(status);
         bookCard.appendChild(statusButton);
+        bookCard.appendChild(deleteButton);
 
         bookContainer.appendChild(bookCard);
 
